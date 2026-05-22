@@ -24,6 +24,34 @@ Validar datos.*/
 
 /*Integrante 3 — Procesamiento
 Realizar cálculos y estadísticas.*/
+double totalVentas = 0;
+for (int i = 0; i< productos.Length; i++)
+{
+    totalVentas += ventas [i] * cantidades[i];
+}
+
+Console.WriteLine ("total vendido:$" + totalVentas);
+
+// buscar productos mas vendidos 
+int mayorCantidad = cantidades [0];
+string productoMasVendido = productos [0];
+
+for (int i = 1; i < productos.Length; i++)
+{
+    if (cantidades [i] > mayorCantidad )
+    {
+        mayorCantidad = cantidades [i];
+        productoMasVendido = productos [i];
+    }
+}
+ Console.WriteLine ("Producto más vendido: " + productoMasVendido );
+Console.WriteLine ("cantidad vendida: " + mayorCantidad);
+
+// calcular el promedio de ventas por producto
+double promedioVentas = totalVentas / productos.Length;
+
+Console.WriteLine ("Promedio de ventas por producto: $" + promedioVentas);
+
 
 
 
