@@ -13,6 +13,9 @@ Desarrollar un programa que permita almacenar y procesar información de ventas 
 /*Integrante 1 — Diseño de datos
 Crear los arreglos.
 Definir variables y arreglos.*/
+string[] productos = new string[10];
+double[] ventas = new double[10];
+int[] cantidades = new int[10];
 
 /*Integrante 2 — Entrada de datos
 Programar el ingreso de información.
