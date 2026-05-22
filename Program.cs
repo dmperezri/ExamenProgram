@@ -17,6 +17,9 @@ string[] productos = new string[10];
 double[] ventas = new double[10];
 int[] cantidades = new int[10];
 
+int contProductos = 0;
+int opcion = 0; 
+
 /*Integrante 2 — Entrada de datos
 Programar el ingreso de información.
 Validar datos.*/
